@@ -1,0 +1,37 @@
+# Simulation waveforms
+*.vcd
+*.vpd
+*.fsdb
+*.wlf
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
+# Compiled simulation files
+work/
+simv
+simv.daidir/
+csrc/
+*.vdb
+
+# Editor files
+*.swp
+
+# Simulation generated files
+sim/covhtmlreport/
+sim/mem_cov*
+sim/modelsim.ini
+
+# Waveform files
+sim/*.vcd
+sim/*.vpd
+sim/*.wlf
+sim/*.fsdb
+
+# Simulation logs
+sim/*.log
