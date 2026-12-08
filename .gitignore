@@ -21,3 +21,6 @@ csrc/
 
 # Editor files
 *.sw
+
+# Editor swap files
+*.sw?
