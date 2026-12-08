@@ -1,0 +1,229 @@
+# vsim -cvgperinstance -vopt -voptargs="+acc" -coverage -sva -c -do " log -r /* ;coverage save -onexit mem_cov1;run -all; exit" -wlf wave_file1.wlf -l test1.log -sv_seed random work.top "+UVM_TESTNAME=axi_rst_seqs_test" 
+# Start time: 18:38:14 on Nov 24,2026
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility.
+# Support of the MGLS_LICENSE_FILE and LM_LICENSE_FILE licensing environment variables will be discontinued starting with the 2025.1 release. Please update to using the SALT_LICENSE_SERVER variable.
+# Please contact Siemens EDA Customer Support (https://support.sw.siemens.com/) for assistance.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# //  Questa Sim-64
+# //  Version 2024.1_2 linux_x86_64 Mar 28 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading sv_std.std
+# Loading work.axi_if(fast)
+# Loading work.axi_rst_if(fast)
+# Loading work.ahb_if(fast)
+# Loading work.ahb_rst_if(fast)
+# Loading mtiUvm.uvm_pkg(fast)
+# Loading work.axi_test_pkg(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading work.top(fast)
+# Loading work.axi_rst_if(fast__2)
+# Loading work.axi_if(fast__2)
+# Loading work.ahb_rst_if(fast__2)
+# Loading work.ahb_if(fast__2)
+# Loading work.axi2ahb_bridge_top(fast)
+# Loading work.axi_controller(fast)
+# Loading work.axi2fifo(fast)
+# Loading work.fifo2axi(fast)
+# Loading work.fifo_wrapper(fast)
+# Loading work.id_resp_fifo(fast)
+# Loading work.resp_fifo(fast)
+# Loading work.rdata_fifo(fast)
+# Loading work.size_fifo(fast)
+# Loading work.id_send_fifo(fast)
+# Loading work.write_fifo(fast)
+# Loading work.data_fifo(fast)
+# Loading work.addr_fifo(fast)
+# Loading work.ahb_controller(fast)
+# Loading /home/cad/eda/MENTORGRAPHICS/Questasim/questasim/uvm-1.1d/linux_x86_64/uvm_dpi.so
+# ** Warning: (vsim-8634) Code was not compiled with coverage options.
+# Sv_Seed = 796997274
+#  log -r /* 
+# coverage save -onexit mem_cov1
+# run -all
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test axi_rst_seqs_test...
+# UVM_INFO @ 0: reporter [UVMTOP] UVM testbench topology:
+# ---------------------------------------------------------------------------
+# Name                                Type                        Size  Value
+# ---------------------------------------------------------------------------
+# uvm_test_top                        axi_rst_seqs_test           -     @491 
+#   env                               axi_env                     -     @527 
+#     ahb_agt_toph                    ahb_agt_top                 -     @549 
+#       agnth[0]                      ahb_agent                   -     @571 
+#         drv                         ahb_driver                  -     @703 
+#           rsp_port                  uvm_analysis_port           -     @718 
+#           seq_item_port             uvm_seq_item_pull_port      -     @710 
+#         mon                         ahb_monitor                 -     @579 
+#           mon_port                  uvm_analysis_port           -     @586 
+#         seqsr                       ahb_seqsr                   -     @594 
+#           rsp_export                uvm_analysis_export         -     @601 
+#           seq_item_export           uvm_seq_item_pull_imp       -     @695 
+#           arbitration_queue         array                       0     -    
+#           lock_queue                array                       0     -    
+#           num_last_reqs             integral                    32    'd1  
+#           num_last_rsps             integral                    32    'd1  
+#     ahb_rst_agt_toph                ahb_rst_agt_top             -     @556 
+#       agnth[0]                      ahb_rst_agent               -     @735 
+#         drv                         ahb_rst_driver              -     @867 
+#           rsp_port                  uvm_analysis_port           -     @882 
+#           seq_item_port             uvm_seq_item_pull_port      -     @874 
+#         mon                         ahb_rst_monitor             -     @743 
+#           rst_mon_port              uvm_analysis_port           -     @750 
+#         seqsr                       ahb_rst_seqsr               -     @758 
+#           rsp_export                uvm_analysis_export         -     @765 
+#           seq_item_export           uvm_seq_item_pull_imp       -     @859 
+#           arbitration_queue         array                       0     -    
+#           lock_queue                array                       0     -    
+#           num_last_reqs             integral                    32    'd1  
+#           num_last_rsps             integral                    32    'd1  
+#     axi_agt_toph                    axi_agt_top                 -     @535 
+#       agnth[0]                      axi_agent                   -     @904 
+#         drv                         axi_driver                  -     @1052
+#           rsp_port                  uvm_analysis_port           -     @1067
+#           seq_item_port             uvm_seq_item_pull_port      -     @1059
+#         mon                         axi_monitor                 -     @912 
+#           axi_monitor_port          uvm_analysis_port           -     @919 
+#           axi_rd_data_monitor_port  uvm_analysis_port           -     @935 
+#           axi_wr_data_monitor_port  uvm_analysis_port           -     @927 
+#         seqsr                       axi_seqsr                   -     @943 
+#           rsp_export                uvm_analysis_export         -     @950 
+#           seq_item_export           uvm_seq_item_pull_imp       -     @1044
+#           arbitration_queue         array                       0     -    
+#           lock_queue                array                       0     -    
+#           num_last_reqs             integral                    32    'd1  
+#           num_last_rsps             integral                    32    'd1  
+#     axi_rst_agt_toph                axi_rst_agt_top             -     @542 
+#       agnth[0]                      axi_rst_agent               -     @1084
+#         drv                         axi_rst_driver              -     @1216
+#           rsp_port                  uvm_analysis_port           -     @1231
+#           seq_item_port             uvm_seq_item_pull_port      -     @1223
+#         mon                         axi_rst_monitor             -     @1092
+#           rst_mon_port              uvm_analysis_port           -     @1099
+#         seqsr                       axi_rst_seqsr               -     @1107
+#           rsp_export                uvm_analysis_export         -     @1114
+#           seq_item_export           uvm_seq_item_pull_imp       -     @1208
+#           arbitration_queue         array                       0     -    
+#           lock_queue                array                       0     -    
+#           num_last_reqs             integral                    32    'd1  
+#           num_last_rsps             integral                    32    'd1  
+#     sb                              axi_scoreboard              -     @563 
+#       fifo_ahb_h[0]                 uvm_tlm_analysis_fifo #(T)  -     @1487
+#         analysis_export             uvm_analysis_imp            -     @1526
+#         get_ap                      uvm_analysis_port           -     @1518
+#         get_peek_export             uvm_get_peek_imp            -     @1502
+#         put_ap                      uvm_analysis_port           -     @1510
+#         put_export                  uvm_put_imp                 -     @1494
+#       fifo_ahb_rst_h[0]             uvm_tlm_analysis_fifo #(T)  -     @1299
+#         analysis_export             uvm_analysis_imp            -     @1338
+#         get_ap                      uvm_analysis_port           -     @1330
+#         get_peek_export             uvm_get_peek_imp            -     @1314
+#         put_ap                      uvm_analysis_port           -     @1322
+#         put_export                  uvm_put_imp                 -     @1306
+#       fifo_axi_h[0]                 uvm_tlm_analysis_fifo #(T)  -     @1346
+#         analysis_export             uvm_analysis_imp            -     @1385
+#         get_ap                      uvm_analysis_port           -     @1377
+#         get_peek_export             uvm_get_peek_imp            -     @1361
+#         put_ap                      uvm_analysis_port           -     @1369
+#         put_export                  uvm_put_imp                 -     @1353
+#       fifo_axi_rdata_h[0]           uvm_tlm_analysis_fifo #(T)  -     @1440
+#         analysis_export             uvm_analysis_imp            -     @1479
+#         get_ap                      uvm_analysis_port           -     @1471
+#         get_peek_export             uvm_get_peek_imp            -     @1455
+#         put_ap                      uvm_analysis_port           -     @1463
+#         put_export                  uvm_put_imp                 -     @1447
+#       fifo_axi_rst_h[0]             uvm_tlm_analysis_fifo #(T)  -     @1252
+#         analysis_export             uvm_analysis_imp            -     @1291
+#         get_ap                      uvm_analysis_port           -     @1283
+#         get_peek_export             uvm_get_peek_imp            -     @1267
+#         put_ap                      uvm_analysis_port           -     @1275
+#         put_export                  uvm_put_imp                 -     @1259
+#       fifo_axi_wdata_h[0]           uvm_tlm_analysis_fifo #(T)  -     @1393
+#         analysis_export             uvm_analysis_imp            -     @1432
+#         get_ap                      uvm_analysis_port           -     @1424
+#         get_peek_export             uvm_get_peek_imp            -     @1408
+#         put_ap                      uvm_analysis_port           -     @1416
+#         put_export                  uvm_put_imp                 -     @1400
+# ---------------------------------------------------------------------------
+# 
+# UVM_INFO ../axi_reset/axi_rst_driver.sv(49) @ 25: uvm_test_top.env.axi_rst_agt_toph.agnth[0].drv [AXI_RST_DRIVER] Printing from AXI_RST Driver
+# ----------------------------------------------------------------------------------------------------------
+# Name                           Type         Size  Value                                                   
+# ----------------------------------------------------------------------------------------------------------
+# req                            axi_rst_xtn  -     @1559                                                   
+#   begin_time                   time         64    0                                                       
+#   depth                        int          32    'd2                                                     
+#   parent sequence (name)       string       7     axi_rst                                                 
+#   parent sequence (full name)  string       56    uvm_test_top.env.axi_rst_agt_toph.agnth[0].seqsr.axi_rst
+#   sequencer                    string       48    uvm_test_top.env.axi_rst_agt_toph.agnth[0].seqsr        
+#   aresetn                      integral     1     'd0                                                     
+# ----------------------------------------------------------------------------------------------------------
+# UVM_INFO ../axi_reset/axi_rst_monitor.sv(58) @ 25: uvm_test_top.env.axi_rst_agt_toph.agnth[0].mon [AXI_RST_MONITOR] Printing from AXI_RST Monitor
+# -----------------------------------
+# Name       Type         Size  Value
+# -----------------------------------
+# xtn        axi_rst_xtn  -     @1242
+#   aresetn  integral     1     'd0  
+# -----------------------------------
+# UVM_INFO ../tb/axi_scoreboard.sv(223) @ 25: uvm_test_top.env.sb [AXI_SCOREBOARD] AXI Reset Operation Success
+# UVM_INFO ../axi_reset/axi_rst_monitor.sv(58) @ 35: uvm_test_top.env.axi_rst_agt_toph.agnth[0].mon [AXI_RST_MONITOR] Printing from AXI_RST Monitor
+# -----------------------------------
+# Name       Type         Size  Value
+# -----------------------------------
+# xtn        axi_rst_xtn  -     @1242
+#   aresetn  integral     1     1    
+# -----------------------------------
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1267) @ 125: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :    9
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [AXI_RST_DRIVER]     1
+# [AXI_RST_MONITOR]     2
+# [AXI_SCOREBOARD]     1
+# [Questa UVM]     2
+# [RNTST]     1
+# [TEST_DONE]     1
+# [UVMTOP]     1
+# ** Note: $finish    : /home/cad/eda/MENTORGRAPHICS/Questasim/questasim/linux_x86_64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 125 ns  Iteration: 54  Instance: /top
+# Saving coverage database on exit...
+# End time: 18:38:16 on Nov 24,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 2
